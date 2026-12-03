@@ -141,3 +141,16 @@ Worker-Prüfstand: vorhandener @babel/parser akzeptiert header.js inklusive JSX 
 - Screenshot: /Users/benprivat/.codex/visualizations/2026/10/21/01a15f24-e1e3-7ed0-9a97-fe21af223d9b/sportangebote-zwei-spalten.jpg.
 - Backup vor diesem reinen Planabschluss: /tmp/turnverein-nav-plan-completion-sWfOCw/PLAN.md. Keine Codeänderung durch diese Ergänzung; vorherige Task-1-Abschnitte unverändert.
 - Nächster Schritt: Hauptagent committet den geprüften Stand und öffnet unmittelbar den PR. Commit-SHA und PR-URL stehen noch aus und werden hier nicht erfunden; kein Deployment.
+
+## Zeitleiste auf Blöcke umstellen (freigegeben am 3. Dezember 2026)
+
+- [x] Live-Referenz und DatoCMS-Originale sichern, Verknüpfungen und Vercel-Umgebung prüfen. Nachweis: 27 eindeutige Original-IDs, Export und bestätigtes Build-Ziel.
+- [ ] Äußeres Erscheinungsbild auf Desktop und Mobil als Referenz sichern. Nachweis: Live-Aufnahmen bei festgehaltenen Breiten.
+- [ ] In DatoCMS Blocktyp `timeline_entry` und Mehrfach-Blockfeld `timeline_entries` ergänzen, 27 Einträge in Live-Reihenfolge übernehmen. Nachweis: Delta-Abgleich für Jahr, Titel und HTML, Altinhalte weiterhin verfügbar.
+- [ ] Gatsby auf das Blockfeld umstellen und die alte Abfrage entfernen. Nachweis: Regressionstest für Reihenfolge und HTML, Gatsby-Build und Vercel-Preview, Vergleich bei beiden Breiten.
+- [ ] PR gegen `main` mergen und Produktion prüfen. Nachweis: 27 identische Einträge und bestandener visueller Vergleich.
+- [ ] Nach ausdrücklicher Löschfreigabe die alten Links und ungenutzten Timeline-Records entfernen. Nachweis: erneuter Build, unveränderte Live-Seite sowie vorher und nachher erfasster Record-Zähler.
+
+Zwischenstand am 3. Dezember: Vercel-Umgebung `main` bestätigt. Alle 27 Originale sind gesichert. DatoCMS veröffentlicht alle 27 Zeitleistenblöcke in Live-Reihenfolge. Der Inhaltsabgleich toleriert die Umwandlung von HTML-Entitäten in die gleichwertigen Zeichen durch den HTML-Editor. Die 26 bisherigen Links sind noch vorhanden.
+
+Die Live-Referenz liegt lokal unter `~/.codex/turnverein-timeline-2026-12-03/live-timeline.json`. Die beiden vorhandenen Sandboxes bleiben bestehen.

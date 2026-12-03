@@ -1,13 +1,8 @@
 
-import React, { useState, useEffect } from "react";
+import React from "react"
 
-function TimelineComponent({ data }) {
-  const [timelineData, setTimelineData] = useState([])
-
-  useEffect(() => {
-    const sortedData = data.sort((a, b) => b.node.year - a.node.year)
-    setTimelineData(sortedData)
-  }, [data])
+function TimelineComponent({ data = [] }) {
+  const timelineData = [...data].sort((a, b) => b.year - a.year)
 
   return (
     <section>
@@ -34,7 +29,7 @@ function TimelineComponent({ data }) {
                 ></div>
                 {timelineData.map((event, index) => (
                   <div
-                    key={index}
+                    key={event.id}
                     className={`mb-8 flex justify-between items-center w-full ${index % 2 === 0
                       ? "flex-row-reverse left-timeline"
                       : "right-timeline"
@@ -44,11 +39,11 @@ function TimelineComponent({ data }) {
                     <div className="order-1 w-5/12 px-1 py-4 text-right">
                       {/* <p className="mb-3 text-base text-red-800">1-6 May, 2021</p> */}
                       <h4 className="mb-3 font-bold text-lg md:text-2xl">
-                        {event.node.year}
+                        {event.year}
                       </h4>
                       <div
                         className=" text-sm md:text-lg leading-8 text-gray-700 text-opacity-100"
-                        dangerouslySetInnerHTML={{ __html: event.node.text }}
+                        dangerouslySetInnerHTML={{ __html: event.text }}
                       />
                     </div>
                   </div>
