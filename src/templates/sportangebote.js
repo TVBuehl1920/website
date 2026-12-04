@@ -25,13 +25,17 @@ export default function Sportangebote(props) {
   )
 }
 export const Head = props => {
-  const seoSettings = (props && props.pageContext?.seoSettings) || {}
-  const pageData = props && props.pageContext
+  const pageData = props.pageContext
+  const seoTitle = pageData?.seoSettings?.title?.trim()
+  const description = pageData?.seoSettings?.description?.trim()
+  const defaultTitle = pageData?.title && `${pageData.title.trim()} in Offenburg-Bühl`
 
   return (
-    <Seo googleFollow={pageData?.googleFollow}
+    <Seo
+      googleFollow={pageData?.googleFollow}
       googleIndex={pageData?.googleIndex}
-      title={seoSettings.title ? seoSettings.seoSettings : ''}
-      description={seoSettings.description ? seoSettings.description : ''} />
+      title={seoTitle && !/^test$/i.test(seoTitle) ? seoTitle : defaultTitle}
+      description={description && !/^test$/i.test(description) ? description : undefined}
+    />
   )
 }
