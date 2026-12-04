@@ -154,3 +154,15 @@ Worker-Prüfstand: vorhandener @babel/parser akzeptiert header.js inklusive JSX 
 Zwischenstand am 3. Dezember: Vercel-Umgebung `main` bestätigt. Alle 27 Originale sind gesichert. DatoCMS veröffentlicht alle 27 Zeitleistenblöcke in Live-Reihenfolge. Der Inhaltsabgleich toleriert die Umwandlung von HTML-Entitäten in die gleichwertigen Zeichen durch den HTML-Editor. Die 26 bisherigen Links sind noch vorhanden.
 
 Die Live-Referenz liegt lokal unter `~/.codex/turnverein-timeline-2026-12-03/live-timeline.json`. Die beiden vorhandenen Sandboxes bleiben bestehen.
+
+## Lokale Auffindbarkeit für Offenburg-Bühl (freigegeben am 4. Dezember 2026)
+
+- [ ] Bestehende DatoCMS-Einträge sichern, Google-Zugriff und Ausgangslage prüfen. Nachweis der betroffenen Datensätze und, bei Zugriff, 28-Tage-Export der Search Console.
+- [ ] Begrüßung und SEO-Texte der Startseite, fünf Sportangebote und Ort vor dem Mitgliedsantrag in DatoCMS ändern. Nachweis durch Abgleich der veröffentlichten Felder und des unveränderten PDF-Links.
+- [ ] CMS-Titel und Fallback in der Sportvorlage korrigieren, Ortsbezug in Sportübersicht und Trainingszeiten ergänzen. Nachweis durch Gatsby-Build und Prüfung der fünf Angebote und einer Seite ohne SEO-Vorgabe.
+- [ ] Code im PR prüfen, Vercel-Preview und Produktion auf Desktop und Mobil verifizieren. Nachweis für direkten Einstieg, Trainingszeiten, PDF-Link und erneutes Laden.
+- [ ] Vorhandenen Maps-Eintrag abgleichen, Ort nur anhand bestätigter Angaben pflegen und nach Veröffentlichung die URL-Prüfung in der Search Console durchführen. Nach sechs bis acht Wochen vergleichbare 28-Tage-Zeiträume und den Anteil von Fehlanfragen auswerten, sobald die Messdaten vorliegen.
+
+Die sieben veröffentlichten Originaleinträge sind unter `~/.codex/turnverein-local-seo-XiO8H8/dato-backup.json` gesichert. Das Skript `publish-seo.cjs` im selben Verzeichnis bereitet die Änderungen vor und hat im Trockenlauf die sieben Einträge und den vorhandenen PDF-Link geprüft. DatoCMS verweigerte den Schreibzugriff mit HTTP 401 `INSUFFICIENT_PERMISSIONS`. Für den Publish-Schritt benötigt das Skript einen lokal bereitgestellten `TURNVEREIN_MIGRATION_TOKEN`. Die Google-Kontozugriffe konnten über die Browserschnittstelle nicht geprüft werden.
+
+Der Code für Sporttitel, Sportübersicht und Trainingszeiten ist per Gatsby-Build und HTML-Prüfung bestätigt. Die fünf priorisierten Sportseiten und der Fallback einer weiteren Seite, die Links zu Trainingszeiten und Mitgliedschaft sowie der vorhandene PDF-Link wurden geprüft. Die ortsbezogenen CMS-Texte, der visuelle Browserdurchlauf und die Produktionsprüfung stehen noch aus.

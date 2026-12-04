@@ -14,7 +14,7 @@ const SportangebotePage = () => {
         <div class="mx-auto max-w-2xl text-center">
           <h1>  Unsere Sportangebote</h1>
           <p class="mt-6 text-md lg:text-lg leading-6 lg:leading-8 text-gray-600">
-            Unser Angebot umfasst eine Vielzahl an unterschiedlichen Sportarten
+            Unser Angebot im Offenburger Stadtteil Bühl umfasst eine Vielzahl an unterschiedlichen Sportarten
             für alle Altersklassen. Von Kinderturnen über klassisches
             Gerätturnen bis hin zu unserem umfangreichen Gymwelt-Angebot bieten
             wir alles um dich maximal fit zu halten. Aber schau doch einfach mal
@@ -42,5 +42,5 @@ const SportangebotePage = () => {
 export default SportangebotePage
 
 export const Head = data => {
-  return <Seo googleFollow googleIndex title="Sportangebote - Turnverein Bühl / Offenburg" description={"Erkunden Sie das vielseitige Angebot des Turnverein Bühl / Offenburg. Von traditionellem Turnen bis zu innovativen Kursen - für jedes Alter und jedes Niveau."} />
+  return <Seo googleFollow googleIndex title="Sportangebote in Offenburg-Bühl | TV 1920 Bühl" description={"Kinderturnen, Fitness und Gymnastik beim TV 1920 Bühl in Offenburg-Bühl. Finde das passende Sportangebot für dein Alter und deine Interessen."} />
 }
