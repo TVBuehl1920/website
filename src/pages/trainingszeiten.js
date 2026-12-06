@@ -37,7 +37,7 @@ const TrainingszeitenPage = () => {
         <div class="mx-auto max-w-2xl text-center mb-4">
           <h1>   Trainingszeiten</h1>
           <p class="mt-6 text-md lg:text-lg leading-6 lg:leading-8 text-gray-600">
-            Unser aktuelles Trainingsprogramm
+            Unser aktuelles Trainingsprogramm im Offenburger Stadtteil Bühl
           </p>
         </div>
         {/* <div className="mb-4 lg:mb-6">
@@ -57,5 +57,5 @@ const TrainingszeitenPage = () => {
 export default TrainingszeitenPage
 
 export const Head = () => (
-  <Seo googleFollow googleIndex title="Trainingszeiten - Turnverein Bühl / Offenburg" description={"Finden Sie Ihre ideale Trainingszeit beim Turnverein Bühl / Offenburg. Übersichtliche Zeiten für alle Kurse und Altersklassen. Planen Sie Ihr Training mit uns."} />
+  <Seo googleFollow googleIndex title="Trainingszeiten in Offenburg-Bühl | TV 1920 Bühl" description={"Alle Trainingszeiten des TV 1920 Bühl in Offenburg-Bühl. Finde Wochentage, Uhrzeiten und Übungsleitungen für Kinderturnen, Fitness und weitere Sportangebote."} />
 )
